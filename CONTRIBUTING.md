@@ -11,7 +11,7 @@ Thank you for helping make dnshunt more reliable for the security community.
 
 ## Development workflow
 
-Go 1.26.7 or newer is required.
+Go 1.26.12 or newer is required.
 
 ```bash
 go mod download

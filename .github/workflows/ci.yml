@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        go: ["1.26.7", "stable"]
+        go: ["1.26.12", "stable"]
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-go@v7
