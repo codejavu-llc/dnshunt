@@ -18,7 +18,7 @@ dnshunt resolves large target sets, stops at the first error-free response by de
 
 ## Install
 
-Go 1.26.7 or newer (the patch floor avoids known standard-library DNS/TLS/HTTP vulnerabilities):
+Source builds require Go 1.26.12 or newer. Use a current security patch of a supported Go release line.
 
 ```bash
 go install github.com/codejavu-llc/dnshunt@latest
